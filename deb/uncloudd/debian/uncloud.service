@@ -3,7 +3,6 @@ Description=Uncloud machine daemon
 After=network-online.target
 Wants=network-online.target
 Requires=docker.socket
-Requires=docker.socket
 
 [Service]
 Type=notify
